@@ -1,0 +1,32 @@
+TODO - projet Relation
+=====================================
+
+✓ ÉTAPE 1 : Création de la classe Relation
+  ✓ Classe model/Relation.java
+  ✓ Implémentation des fonctions de gestion des relations
+  ✓ Compilation en bin/model/Relation.class
+
+✓ ÉTAPE 2 : Utilitaires et base de données
+  ✓ Classe utils/Database.java - Gestion de la base de données
+  ✓ Classe utils/Lecteur.java - Lecture des fichiers CSV/META
+  ✓ Classe utils/Convertisseur.java - Conversion de données
+  ✓ Classe utils/AnalyseRequete.java - Analyse des requêtes
+  ✓ Compilation des classes utilitaires
+
+✓ ÉTAPE 3 : Création du Terminal
+  ✓ Classe display/Terminal.java - Interface terminal
+  ✓ Classe display/Main.java - Point d'entrée
+  ✓ Implémentation de l'affichage
+  ✓ Compilation en bin/display/
+
+✓ ÉTAPE 4 : Système de commandes
+  ✓ Classe listener/CommandeListener.java - Gestion des commandes
+  ✓ Intégration avec le terminal
+  ✓ Compilation en bin/listener/
+
+✓ ÉTAPE 5 : Données de test
+  ✓ Fichiers CSV/META : Test
+  ✓ Structures de données prêtes
+
+EN COURS / À FAIRE :
+  [ ] Documentation
